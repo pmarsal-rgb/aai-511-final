@@ -1,0 +1,21 @@
+# Data (download from Kaggle, do not commit)
+data/
+midiclassics/
+*.mid
+*.midi
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environments
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
