@@ -22,69 +22,52 @@ path = kagglehub.dataset_download("blanderbuss/midi-classic-music")
 DATA_ROOT = os.path.join(path, "midiclassics")   # data is HERE, not at the root
 ```
 
-**Do not commit the data.** It is in `.gitignore`. Everyone downloads it locally.
+File counts and class balance: see the inventory table in `/data_notes` (Jamie).
 
-### Read this before you write a loader
+## Read this before you write a loader
 
-Two things in this dataset will silently give you wrong results:
+Two things in this dataset will silently give you wrong results with no error message.
 
-**1. Use recursive glob. The files are in nested subfolders.**
-Bach's files are spread across 18 subfolders. A flat glob finds 131 files.
-A recursive glob finds 1,024. You will lose 87% of Bach and get no error.
+**1. Use recursive glob. Files are in nested subfolders.**
+Bach's files are spread across many subfolders. A flat glob finds only a fraction
+of them and fails silently.
 
 ```python
-# WRONG: returns 131 Bach files
+# WRONG: misses most of Bach
 glob.glob(f"{DATA_ROOT}/Bach/*.mid")
 
-# RIGHT: returns 1,024 Bach files
+# RIGHT
 glob.glob(f"{DATA_ROOT}/Bach/**/*.mid", recursive=True)
 ```
 
 **2. Use `midiclassics/` only.**
-The archive root also has loose MIDI files (Tchaikovsky, Wagner, and others)
-and a nested `midiclassics.zip`. Ignore both.
+The archive root also contains loose MIDI files from other composers and a nested
+`midiclassics.zip`. Ignore both.
 
-### File counts (verified)
+## Constraints
 
-| Composer  | Files | Share |
-|-----------|-------|-------|
-| Bach      | 1,024 | 62.8% |
-| Mozart    | 257   | 15.8% |
-| Beethoven | 213   | 13.1% |
-| Chopin    | 136   | 8.3%  |
-| **Total** | **1,630** | |
+**The dataset is heavily imbalanced.** Bach dominates. Overall accuracy alone
+will be misleading, so we report precision, recall, and a confusion matrix per
+composer, and compare every model against the majority-class baseline.
 
-**The dataset is heavily imbalanced. Bach outnumbers Chopin 7.5 to 1.**
+**There is no train/dev/test split. We create it.** Split by piece, stratified by
+composer. Never let windowed segments of the same piece land in both train and
+test, or accuracy will be inflated and meaningless. Applies to both models.
 
-## Known data issues
+**A small number of files fail to parse.** Skip them on load rather than letting
+them crash the pipeline.
 
-**Majority-class baseline is 63%.**
-Always guessing "Bach" scores 62.8% accuracy. Any model we build must be
-compared against this number. Report precision and recall per composer, not
-just overall accuracy, or our results will be misleading.
-
-**Bach is over-represented by chorales.**
-519 of Bach's 1,024 files come from one folder (Bwv001-400 Chorales). These are
-short, formulaic, four-part pieces. The model may learn "chorale texture"
-rather than "Bach." Worth addressing in preprocessing and discussing in the report.
-
-**There is no train/dev/test split. We create it.**
-Split by piece, stratified by composer. Never let windowed segments of the same
-piece land in both train and test, or accuracy will be inflated and meaningless.
-
-**Possible near-duplicate files.**
-`Nueva carpeta` subfolders inside Bach/Orchestral Suites and Mozart/Piano Sonatas
-appear to hold second copies of the same compositions in different encodings.
-Only 20 files are byte-identical, so hashing alone will not catch these.
-Leakage risk if the same piece ends up on both sides of the split.
-
-**Corrupt files: 2 of 1,630** (one Beethoven, one Mozart). Skip them on load.
+**Watch for near-duplicate files.** Some subfolders appear to hold second copies
+of the same compositions in different encodings. If the same piece lands on both
+sides of the split, results leak.
 
 ## Approach
 
 - **LSTM**: reads each piece as a sequence of note events (pitch, duration, velocity, timing)
 - **CNN**: reads each piece as a piano-roll image
-- Both trained on the same preprocessed data, then compared on accuracy, precision, recall, and confusion matrix
+
+Both trained on the same preprocessed data, then compared on accuracy, precision,
+recall, and confusion matrix.
 
 ## Team
 
@@ -92,21 +75,20 @@ Leakage risk if the same piece ends up on both sides of the split.
 |----------|------|
 | Paola    | Repo and integration, preprocessing pipeline, shared training setup |
 | Gisselle | Project coordination, LSTM model, report integration |
-| Jamie    | Dataset inspection, CNN model, figures and visualizations |
+| Jamie    | Dataset inspection and inventory, CNN model, figures |
 
 ## Deliverables
 
-- **Team Project Status Update Form**: due Monday, July 20
+- **Status Update Form**: due Monday, July 20
 - **Project Report** (PDF, APA 7): `Project_Report-TeamN.pdf`
 - **Project Notebook** (.ipynb, exported to PDF or HTML)
-- **Final due: Tuesday, August 11 at 2:59am.** No extensions. 3 submission attempts allowed.
+- **Final due Tuesday, August 11, 2:59am.** No extensions. 3 attempts allowed.
 
-## Reminder: AI tool disclosure is required
+## AI tool disclosure is required
 
-The assignment requires us to explicitly disclose, cite, and explain any use of
-AI tools (ChatGPT, Gemini, Copilot, and so on) in both the code and the report.
-Track your AI usage as you go so we are not reconstructing it in Week 7.
-Turnitin is enabled on this submission.
+The assignment requires us to disclose, cite, and explain any use of AI tools in
+both the code and the report. Track your usage as you go so we are not
+reconstructing it in Week 7. Turnitin is enabled.
 
 ## Repo structure
 
