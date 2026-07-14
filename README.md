@@ -80,7 +80,7 @@ recall, and confusion matrix.
 ## Deliverables
 
 - **Status Update Form**: due Monday, July 20
-- **Project Report** (PDF, APA 7): `Project_Report-TeamN.pdf`
+- **Project Report** (PDF, APA 7): `Project_Report-Team2.pdf`
 - **Project Notebook** (.ipynb, exported to PDF or HTML)
 - **Final due Tuesday, August 11, 2:59am.** No extensions. 3 attempts allowed.
 
