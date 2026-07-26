@@ -1,0 +1,5 @@
+composer,folders,train,dev,test,total_files,pct_of_corpus,size_mb
+Bach,Bach,819,103,102,1024,62.8,13.8
+Beethoven,Beethoven,171,21,21,213,13.1,14.0
+Chopin,Chopin,109,14,13,136,8.3,3.0
+Mozart,Mozart,205,26,26,257,15.8,11.1
