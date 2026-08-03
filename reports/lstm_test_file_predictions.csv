@@ -1,0 +1,163 @@
+filepath,actual_label,actual_composer,number_of_sequences,probability_bach,probability_beethoven,probability_chopin,probability_mozart,predicted_label,predicted_composer,correct_prediction
+Bach/Bwv001- 400 Chorales/035300b_.mid,0,Bach,1,0.6163852,0.050509922,0.32076043,0.0123444535,0,Bach,True
+Bach/Bwv001- 400 Chorales/035600b_.mid,0,Bach,1,0.64061284,0.040669348,0.30870107,0.010016756,0,Bach,True
+Bach/Bwv001- 400 Chorales/035900b_.mid,0,Bach,1,0.6899801,0.045434944,0.24530128,0.019283663,0,Bach,True
+Bach/Bwv001- 400 Chorales/036200b_.mid,0,Bach,3,0.67211795,0.039851297,0.2764133,0.011617395,0,Bach,True
+Bach/Bwv001- 400 Chorales/036500b_.mid,0,Bach,1,0.560284,0.059692424,0.3662606,0.0137629025,0,Bach,True
+Bach/Bwv001- 400 Chorales/036800b_.mid,0,Bach,1,0.6168969,0.048177682,0.32373744,0.011187868,0,Bach,True
+Bach/Bwv001- 400 Chorales/037100b_.mid,0,Bach,3,0.615177,0.04576829,0.32857475,0.010479993,0,Bach,True
+Bach/Bwv001- 400 Chorales/037300bv.mid,0,Bach,1,0.5529535,0.052238945,0.38544995,0.009357561,0,Bach,True
+Bach/Bwv001- 400 Chorales/037600b_.mid,0,Bach,1,0.669745,0.035543967,0.28534994,0.009361087,0,Bach,True
+Bach/Bwv001- 400 Chorales/037900b_.mid,0,Bach,1,0.6231596,0.04807743,0.3163986,0.01236435,0,Bach,True
+Bach/Bwv001- 400 Chorales/038200b_.mid,0,Bach,1,0.59339964,0.04973127,0.34559232,0.011276786,0,Bach,True
+Bach/Bwv001- 400 Chorales/038500b_.mid,0,Bach,1,0.628681,0.03900912,0.3238337,0.008476176,0,Bach,True
+Bach/Bwv001- 400 Chorales/038800b_.mid,0,Bach,1,0.6032246,0.048831623,0.3365436,0.011400093,0,Bach,True
+Bach/Bwv001- 400 Chorales/039100b_.mid,0,Bach,1,0.707371,0.0316103,0.25295573,0.008062983,0,Bach,True
+Bach/Bwv001- 400 Chorales/039400b_.mid,0,Bach,1,0.69253296,0.03528331,0.26276958,0.00941416,0,Bach,True
+Bach/Bwv001- 400 Chorales/039700b_.mid,0,Bach,1,0.6913957,0.04010892,0.25603983,0.012455577,0,Bach,True
+Bach/Bwv001- 400 Chorales/040000b_.mid,0,Bach,1,0.64687085,0.04078489,0.3018563,0.010487886,0,Bach,True
+Bach/Bwv001- 400 Chorales/040300b_.mid,0,Bach,1,0.6728743,0.03430724,0.28506553,0.0077530597,0,Bach,True
+Bach/Bwv001- 400 Chorales/040500b_.mid,0,Bach,1,0.61929923,0.04627696,0.32270327,0.0117205195,0,Bach,True
+Bach/Bwv001- 400 Chorales/040800b_.mid,0,Bach,1,0.6484288,0.036374193,0.30650076,0.008696254,0,Bach,True
+Bach/Bwv001- 400 Chorales/041000b_.mid,0,Bach,1,0.68039393,0.039854802,0.26889053,0.010860762,0,Bach,True
+Bach/Bwv001- 400 Chorales/041300b_.mid,0,Bach,2,0.63579255,0.04601864,0.30667043,0.011518359,0,Bach,True
+Bach/Bwv001- 400 Chorales/041600b_.mid,0,Bach,1,0.6354845,0.038698502,0.3177575,0.008059574,0,Bach,True
+Bach/Bwv001- 400 Chorales/041900b_.mid,0,Bach,1,0.69209516,0.03488285,0.26291668,0.010105293,0,Bach,True
+Bach/Bwv001- 400 Chorales/042200b_.mid,0,Bach,1,0.65532404,0.045511086,0.2854818,0.013683045,0,Bach,True
+Bach/Bwv001- 400 Chorales/042500b_.mid,0,Bach,2,0.56431675,0.055828515,0.36775905,0.012095542,0,Bach,True
+Bach/Bwv001- 400 Chorales/042800b_.mid,0,Bach,1,0.66728944,0.03632577,0.28772095,0.008663891,0,Bach,True
+Bach/Bwv001- 400 Chorales/043100b_.mid,0,Bach,1,0.63004965,0.03627787,0.32655072,0.007121727,0,Bach,True
+Bach/Bwv001- 400 Chorales/043400b_.mid,0,Bach,1,0.61005676,0.06132127,0.30808622,0.020535788,0,Bach,True
+Bach/Bwv001- 400 Chorales/043700b_.mid,0,Bach,3,0.59602517,0.04513086,0.35081267,0.008031407,0,Bach,True
+Bach/Bwv001- 400 Chorales/060600b_.mid,0,Bach,1,0.6651882,0.04669781,0.2742254,0.013888631,0,Bach,True
+Bach/Bwv001- 400 Chorales/064200b_.mid,0,Bach,3,0.5582128,0.06996844,0.3528372,0.018981539,0,Bach,True
+Bach/Bwv001- 400 Chorales/064700b_.mid,0,Bach,5,0.69540435,0.04172508,0.25034106,0.012529512,0,Bach,True
+Bach/Bwv001- 400 Chorales/065000b_.mid,0,Bach,6,0.7190602,0.06418965,0.14569533,0.07105485,0,Bach,True
+Bach/Bwv001- 400 Chorales/065300b_.mid,0,Bach,7,0.414084,0.10698288,0.44875214,0.030180963,2,Chopin,False
+Bach/Bwv001- 400 Chorales/065600b_.mid,0,Bach,13,0.73158973,0.039587393,0.21105406,0.017768826,0,Bach,True
+Bach/Bwv001- 400 Chorales/065900b_.mid,0,Bach,4,0.68172765,0.043964915,0.25851318,0.01579427,0,Bach,True
+Bach/Bwv001- 400 Chorales/066200b_.mid,0,Bach,9,0.5576494,0.06517486,0.36033663,0.01683909,0,Bach,True
+Bach/Bwv001- 400 Chorales/066500b_.mid,0,Bach,6,0.61515206,0.04662696,0.32777905,0.010441974,0,Bach,True
+Bach/Bwv001- 400 Chorales/066800b_.mid,0,Bach,2,0.47205132,0.07881607,0.43390483,0.015227867,0,Bach,True
+Bach/Bwv001- 400 Chorales/069100b_.mid,0,Bach,1,0.727542,0.04015234,0.21645051,0.015855206,0,Bach,True
+Bach/Bwv001- 400 Chorales/070000b_.mid,0,Bach,4,0.6606157,0.06141475,0.2597928,0.018176729,0,Bach,True
+Bach/Bwv001- 400 Chorales/073800b_.mid,0,Bach,2,0.61173165,0.05810955,0.31529856,0.0148601765,0,Bach,True
+Bach/Bwv001- 400 Chorales/076903b_.mid,0,Bach,3,0.64617544,0.04268403,0.30118266,0.0099578155,0,Bach,True
+Bach/Bwv001- 400 Chorales/109100b_.mid,0,Bach,2,0.6504177,0.033083253,0.3107714,0.0057277,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv002.6.mid,0,Bach,1,0.5898618,0.04321462,0.35895237,0.007971192,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv003.6.mid,0,Bach,1,0.66367877,0.034152683,0.29378533,0.008383247,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv003.6v.mid,0,Bach,1,0.66367877,0.034152683,0.29378533,0.008383247,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv005.7.mid,0,Bach,1,0.6550455,0.037032958,0.2997972,0.008124376,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv009.7.mid,0,Bach,1,0.69556105,0.035474412,0.25804576,0.010918661,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv012.7.mid,0,Bach,1,0.6942236,0.05148727,0.22598036,0.02830884,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv016.6.mid,0,Bach,1,0.7052146,0.034786515,0.24919939,0.010799403,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv018.5.mid,0,Bach,1,0.6011401,0.040931765,0.3506592,0.0072689336,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv018a.5.mid,0,Bach,1,0.6482472,0.03723854,0.3063442,0.008170016,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv024.6.mid,0,Bach,7,0.85464686,0.034136314,0.035221066,0.07599573,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv024.6s.mid,0,Bach,1,0.6135863,0.05265505,0.3189441,0.014814421,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv027.6.mid,0,Bach,1,0.50112224,0.08341153,0.3909393,0.024526943,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv032.6.mid,0,Bach,1,0.6622119,0.033676397,0.29658192,0.007529772,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv036(2).4.mid,0,Bach,1,0.6464462,0.041680463,0.30044052,0.011432766,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv036(2).8.mid,0,Bach,1,0.7022903,0.032218117,0.25557503,0.009916573,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv768 Chorale and Variations/bsgjg_c.mid,0,Bach,1,0.7752222,0.035920143,0.17692165,0.011935937,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv768 Chorale and Variations/bsgjg_f.mid,0,Bach,2,0.72269374,0.055137657,0.20126769,0.020900924,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv768 Chorale and Variations/bsgjg_i.mid,0,Bach,2,0.8078825,0.04996943,0.094248,0.047900096,0,Bach,True
+Bach/Bwv001- 400 Chorales/Bwv768 Chorale and Variations/bsgjg_l.mid,0,Bach,2,0.2712229,0.15725596,0.5305104,0.04101063,2,Chopin,False
+Bach/Bwv0526 Sonate en trio n2.mid,0,Bach,26,0.78174853,0.03822451,0.1468038,0.033223156,0,Bach,True
+Bach/Bwv0529 Sonate en trio n5.mid,0,Bach,32,0.7968236,0.045430936,0.10107024,0.05667524,0,Bach,True
+Bach/Bwv0532 Toccata and Fugue.mid,0,Bach,37,0.5855591,0.11243631,0.09096973,0.21103483,0,Bach,True
+Bach/Bwv0536 Prelude and Fugue.mid,0,Bach,12,0.77539295,0.03666301,0.1670927,0.0208513,0,Bach,True
+Bach/Bwv0539 Prelude and Fugue.mid,0,Bach,15,0.49817705,0.14271538,0.13987623,0.21923132,0,Bach,True
+Bach/Bwv0542 Fantasia and Fugue.mid,0,Bach,23,0.6898284,0.060709745,0.19034031,0.059121557,0,Bach,True
+Bach/Bwv0546 Prelude and Fugue.mid,0,Bach,22,0.77879834,0.03533213,0.16415219,0.021717276,0,Bach,True
+Bach/Bwv0550 Prelude and Fugue.mid,0,Bach,16,0.8162512,0.033032082,0.12188673,0.028829971,0,Bach,True
+Bach/Bwv0554 Short Prelude and Fugue n2 (Spurious).mid,0,Bach,6,0.75371426,0.03490728,0.19728152,0.014096942,0,Bach,True
+Bach/Bwv0557 Short Prelude and Fugue n5 (Spurious).mid,0,Bach,4,0.7391576,0.04102709,0.20080248,0.019012813,0,Bach,True
+Bach/Bwv0560 Short Prelude and Fugue n8 (Spurious).mid,0,Bach,7,0.76389676,0.054661065,0.13957739,0.041864853,0,Bach,True
+Bach/Bwv0564 Toccata Adagio and Fugue.MID,0,Bach,29,0.43994844,0.1665579,0.121945605,0.27154806,0,Bach,True
+Bach/Bwv0570 Fantasia.mid,0,Bach,7,0.11749335,0.27047226,0.04083579,0.5711986,3,Mozart,False
+Bach/Bwv0593 Vivaldi Concerto Arrangement RV522.mid,0,Bach,29,0.75679624,0.054708764,0.068522885,0.11997214,0,Bach,True
+Bach/Bwv0815 French Suite n4.mid,0,Bach,45,0.6221417,0.08782762,0.17238718,0.117643476,0,Bach,True
+Bach/Bwv0906 Fantasia and Fugue.mid,0,Bach,19,0.6786193,0.07523033,0.1726087,0.07354159,0,Bach,True
+Bach/Bwv0912 Toccata.MID,0,Bach,24,0.45094538,0.17003225,0.14993697,0.22908539,0,Bach,True
+Bach/Bwv0915 Toccata.MID,0,Bach,23,0.4174136,0.17092791,0.17913447,0.23252402,0,Bach,True
+Bach/Bwv0934 Little Prelude n2.mid,0,Bach,3,0.87771386,0.03287131,0.035020582,0.05439427,0,Bach,True
+Bach/Bwv0937 Little Prelude n5.mid,0,Bach,4,0.729566,0.09150161,0.09831226,0.08062017,0,Bach,True
+Bach/Bwv0967 Sonata.mid,0,Bach,9,0.5029684,0.13245146,0.07427555,0.29030466,0,Bach,True
+Bach/Bwv772-786 Two Part Inventions/Bwv774 Invention n03.mid,0,Bach,2,0.573576,0.12510124,0.19512959,0.106193155,0,Bach,True
+Bach/Bwv772-786 Two Part Inventions/Bwv777 Invention n06.mid,0,Bach,5,0.77158916,0.074536815,0.08029661,0.073577404,0,Bach,True
+Bach/Bwv772-786 Two Part Inventions/Bwv780 Invention n09 .mid,0,Bach,2,0.41322154,0.2153019,0.2751264,0.09635018,0,Bach,True
+Bach/Bwv772-786 Two Part Inventions/Bwv783 Invention n12 .mid,0,Bach,3,0.5915326,0.09189564,0.26765856,0.048913226,0,Bach,True
+Bach/Bwv772-786 Two Part Inventions/Bwv786 Invention n15.mid,0,Bach,2,0.5729467,0.082833886,0.29955542,0.044663977,0,Bach,True
+Bach/Bwv787-801 Three Part Inventions (Sinfonias)/Bwv0787 Sinfonia n1.mid,0,Bach,2,0.5722266,0.13228184,0.10623978,0.18925181,0,Bach,True
+Bach/Bwv787-801 Three Part Inventions (Sinfonias)/Bwv0790 Sinfonia n4.mid,0,Bach,2,0.84182894,0.045870494,0.06787696,0.04442363,0,Bach,True
+Bach/Bwv787-801 Three Part Inventions (Sinfonias)/Bwv0793 Sinfonia n7.mid,0,Bach,3,0.78914315,0.07647697,0.062113453,0.07226641,0,Bach,True
+Bach/Bwv787-801 Three Part Inventions (Sinfonias)/Bwv0796 Sinfonia n10.mid,0,Bach,3,0.83895946,0.053443033,0.06727189,0.040325634,0,Bach,True
+Bach/Bwv787-801 Three Part Inventions (Sinfonias)/Bwv0799 Sinfonia n13.mid,0,Bach,3,0.68428844,0.09084484,0.08378673,0.14107995,0,Bach,True
+"Bach/Clavierubung Part 111,Duet No.2 in F Major.mid",0,Bach,7,0.49915,0.12182905,0.3128468,0.066174135,0,Bach,True
+Bach/Concertos/Bwv1050 Brandenburg Concert n5 1-2-3movs.MID,0,Bach,98,0.6814504,0.07342271,0.046599027,0.19852789,0,Bach,True
+Bach/Harpsichord Concertos/Bwv1061 Two Harpsichords Concerto n2.mid,0,Bach,78,0.53276134,0.102748685,0.07914432,0.28534564,0,Bach,True
+Bach/Harpsichord Concertos/Bwv1065 Four Harpsichords Concerto.mid,0,Bach,84,0.28426772,0.20751649,0.027661715,0.48055407,3,Mozart,False
+Bach/Piano version of Bachs two part inventions No...mid,0,Bach,4,0.5618783,0.114884585,0.18984878,0.13338831,0,Bach,True
+"Bach/Prelude and Fugue in A, BWV 888.mid",0,Bach,7,0.32961917,0.16934931,0.24033555,0.26069596,0,Bach,True
+"Bach/Toccata and Fugue in D minor, BWV 565. (Busoni Piano Arr.mid",0,Bach,30,0.2715592,0.22130077,0.2320573,0.2750827,3,Mozart,False
+Beethoven/Anh06 Rondo.mid,1,Beethoven,22,0.33207327,0.19350718,0.16172503,0.31269452,0,Bach,False
+Beethoven/Bagatella Fur Elise.mid,1,Beethoven,4,0.12093754,0.28335765,0.2402637,0.35544106,3,Mozart,False
+Beethoven/Hess059 Exercizio Per Pianoforte.mid,1,Beethoven,2,0.42902926,0.18556692,0.16799104,0.2174128,0,Bach,False
+Beethoven/Hess073 Bagatella.mid,1,Beethoven,1,0.589015,0.059126336,0.33264488,0.019213768,0,Bach,False
+Beethoven/Lieder op46 ''Adelaide''.mid,1,Beethoven,18,0.31524563,0.22839358,0.16421264,0.29214817,0,Bach,False
+Beethoven/Lieder op99 ''Der Mann Von Wort''.mid,1,Beethoven,4,0.10189743,0.28807008,0.055704407,0.55432814,3,Mozart,False
+Beethoven/March No.3.mid,1,Beethoven,52,0.11064133,0.33683112,0.2842498,0.2682777,1,Beethoven,True
+Beethoven/Overture ''Inauguration of the House'' op214.mid,1,Beethoven,126,0.17481667,0.39037484,0.09460298,0.34020555,1,Beethoven,True
+Beethoven/Overture ''King Stephen''.mid,1,Beethoven,88,0.11681395,0.44871405,0.11863803,0.31583396,1,Beethoven,True
+"Beethoven/Piano Sonata No.27,  3rd mov.mid",1,Beethoven,32,0.06745983,0.22136277,0.6197668,0.09141062,2,Chopin,False
+Beethoven/Rage over a lost pennny.mid,1,Beethoven,27,0.19917466,0.2670927,0.13105065,0.40268198,3,Mozart,False
+Beethoven/Sechs Variationen.mid,1,Beethoven,12,0.076391846,0.33034253,0.29293874,0.30032688,1,Beethoven,True
+Beethoven/Sketch for Piano Allegretto.mid,1,Beethoven,1,0.36500403,0.15226434,0.06811424,0.41461745,3,Mozart,False
+Beethoven/Sketch for Piano Presto.mid,1,Beethoven,3,0.11593107,0.25550088,0.05666395,0.5719041,3,Mozart,False
+Beethoven/Sonata op78 1st mov.mid,1,Beethoven,16,0.030532066,0.28461418,0.53252035,0.1523334,2,Chopin,False
+Beethoven/Sonatina In C.mid,1,Beethoven,14,0.05333862,0.27975708,0.056624852,0.61027944,3,Mozart,False
+Beethoven/WoO048 Rondo.mid,1,Beethoven,6,0.18986213,0.28877157,0.11523504,0.40613127,3,Mozart,False
+Beethoven/WoO052 Bagatella.mid,1,Beethoven,20,0.25571507,0.22789319,0.23225752,0.28413424,3,Mozart,False
+Beethoven/WoO056 Bagatella.mid,1,Beethoven,3,0.061100077,0.34328797,0.15518446,0.44042754,3,Mozart,False
+Beethoven/WoO061a Mouvement Pour Piano.mid,1,Beethoven,1,0.26810625,0.26306307,0.15149516,0.31733552,3,Mozart,False
+Beethoven/WoO083 Six Escotish Dances for Piano.mid,1,Beethoven,6,0.6199407,0.09211981,0.19880234,0.089137174,0,Bach,False
+Chopin/2 Polonaises op26 n1.mid,2,Chopin,18,0.36255866,0.18332498,0.09555593,0.3585604,0,Bach,False
+Chopin/Ecossaise No.2 in G.mid,2,Chopin,2,0.0020521556,0.06230493,0.91714597,0.018496906,2,Chopin,True
+Chopin/Finale to B Minor Paino Sonata.mid,2,Chopin,24,0.016981648,0.23168653,0.70072603,0.05060582,2,Chopin,True
+Chopin/Impromptu n3 op51.mid,2,Chopin,12,0.10680159,0.13863195,0.6970517,0.0575148,2,Chopin,True
+Chopin/Mazurka op67 n3 Drchew.mid,2,Chopin,3,0.010320063,0.21578701,0.7183771,0.055515826,2,Chopin,True
+Chopin/Mazurka op7 n1.mid,2,Chopin,6,0.004230304,0.19190441,0.73408747,0.06977782,2,Chopin,True
+Chopin/Mazurka op7 n2.mid,2,Chopin,6,0.008821887,0.26719034,0.6047536,0.11923412,2,Chopin,True
+Chopin/Nocturne op37 01.mid,2,Chopin,7,0.01610365,0.23390813,0.63584775,0.114140406,2,Chopin,True
+Chopin/Nocturne op37 n2.mid,2,Chopin,9,0.005458638,0.17220947,0.7601408,0.062191103,2,Chopin,True
+Chopin/Nocturne op72 n1.mid,2,Chopin,5,0.003360737,0.10665327,0.871892,0.018093953,2,Chopin,True
+Chopin/Piano Concerto n2 2mov.mid,2,Chopin,44,0.2964745,0.18575673,0.31865117,0.19911762,2,Chopin,True
+"Chopin/Sonata No.3, 2nd Mov, Scherzo.mid",2,Chopin,7,0.009212774,0.22704336,0.70810586,0.05563804,2,Chopin,True
+Chopin/Trois Nouvelles Etudes (Op.posth.).mid,2,Chopin,15,0.18663563,0.25076008,0.34967792,0.21292637,2,Chopin,True
+Mozart/Contradance n1.mid,3,Mozart,1,0.21161422,0.20520064,0.04153459,0.5416506,3,Mozart,True
+Mozart/Contradance n2.mid,3,Mozart,1,0.7063876,0.07973721,0.053170297,0.16070494,0,Bach,False
+Mozart/Contradance n3.mid,3,Mozart,4,0.68280834,0.071385354,0.06772621,0.17808008,0,Bach,False
+Mozart/K02 Minuet in F.mid,3,Mozart,1,0.022822417,0.24976519,0.014712004,0.71270037,3,Mozart,True
+Mozart/K03 Allegro in Bb.mid,3,Mozart,1,0.03402618,0.26110524,0.021209277,0.6836593,3,Mozart,True
+Mozart/K117 Offertorio Jubilate Deo.mid,3,Mozart,17,0.78507775,0.0596672,0.033273447,0.121981554,0,Bach,False
+Mozart/K401 Fuga in G minor .mid,3,Mozart,7,0.76964253,0.031657953,0.18726961,0.011429877,0,Bach,False
+Mozart/K527 Overture ''Don Giovanni''.mid,3,Mozart,59,0.12405418,0.34658673,0.05862523,0.47073385,3,Mozart,True
+Mozart/K573 9 Variations for Piano Uber Duport.mid,3,Mozart,34,0.103343904,0.26027867,0.09467387,0.5417036,3,Mozart,True
+Mozart/K608 Fantasia for Mechanical Organ.mid,3,Mozart,26,0.22793946,0.23432697,0.16189218,0.3758414,3,Mozart,True
+Mozart/K620 Overture The Magic Flute.mid,3,Mozart,13,0.18838626,0.23600484,0.104376666,0.47123224,3,Mozart,True
+Mozart/Piano Concertos/Piano Concerto n16 K451 1mov.mid,3,Mozart,65,0.35903877,0.16673547,0.038195256,0.43603048,3,Mozart,True
+Mozart/Piano Concertos/Piano Concerto n16 K451 3mov.mid,3,Mozart,46,0.42110786,0.13576123,0.015613085,0.4275178,3,Mozart,True
+Mozart/Piano Concertos/Piano Concerto n17 K453 3mov.mid,3,Mozart,50,0.37125197,0.17507255,0.05282893,0.40084657,3,Mozart,True
+Mozart/Piano Concertos/Piano Concerto n6 K238 1mov.mid,3,Mozart,32,0.2728725,0.19155815,0.04372424,0.4918451,3,Mozart,True
+Mozart/Piano Concertos/Piano Concerto n6 K238 3mov.mid,3,Mozart,36,0.18667904,0.23098516,0.06871379,0.51362205,3,Mozart,True
+Mozart/Piano Sonatas/Nueva carpeta/K284 Piano Sonata n06 .mid,3,Mozart,73,0.15610729,0.29383162,0.11351485,0.43654627,3,Mozart,True
+Mozart/Piano Sonatas/Nueva carpeta/K357 Piano Sonata 4 Hands.mid,3,Mozart,37,0.18674402,0.24450468,0.241202,0.32754934,3,Mozart,True
+Mozart/Piano Sonatas/Nueva carpeta/K381 Piano Sonata 4 Hands.mid,3,Mozart,34,0.21564321,0.2477125,0.27060977,0.2660345,2,Chopin,False
+Mozart/Piano Sonatas/Nueva carpeta/K497 Piano Sonata 4 Hands.mid,3,Mozart,77,0.18106559,0.25413778,0.21323521,0.35156143,3,Mozart,True
+Mozart/Piano Sonatas/Nueva carpeta/K576 Piano Sonata n19 .mid,3,Mozart,40,0.24179006,0.22861645,0.08340567,0.4461878,3,Mozart,True
+Mozart/Piano Sonatas/Piano Sonata n06 K284.mid,3,Mozart,52,0.121706605,0.2679721,0.095026106,0.51529515,3,Mozart,True
+Mozart/Piano Sonatas/Piano Sonata n08 K311.mid,3,Mozart,35,0.13482212,0.2469301,0.085301094,0.53294665,3,Mozart,True
+Mozart/Piano Sonatas/Piano Sonata n19 K576.mid,3,Mozart,29,0.19691437,0.19622235,0.0647582,0.5421051,3,Mozart,True
+Mozart/Rondo in C.mid,3,Mozart,13,0.44403186,0.1383648,0.20076561,0.21683773,0,Bach,False
+Mozart/Sonatina n22 4mov.mid,3,Mozart,4,0.058286596,0.3025825,0.053310875,0.5858201,3,Mozart,True
