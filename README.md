@@ -3,14 +3,29 @@
 Classifying classical composers from MIDI files using two deep learning
 architectures (LSTM and CNN), then comparing their performance.
 
+## Results
+
+Both models were evaluated on the same 162 held-out test files (file-level predictions,
+aggregated from windows by averaging probabilities).
+
+| Model | Input representation | File accuracy | Macro F1 |
+|-------|----------------------|---------------|----------|
+| **CNN (Final E7)** | Piano-roll images | **85.2%** | 0.745 |
+| LSTM (Final) | Note-event sequences | 77.2% | 0.534 |
+
+Majority-class baseline (always predict Bach): 63.0%. The CNN was the stronger model.
+The largest performance gap appeared on the underrepresented composers: the LSTM
+failed to distinguish Beethoven (often predicting Mozart), while the CNN separated
+the classes more reliably.
+
+## Final Deliverables
+
+- **Notebook:** `notebooks/final_project.ipynb` (full project: preprocessing, both models, evaluation, comparison)
+- **Report:** `reports/` (APA 7 PDF)
+
 ## Scope
 
-Per the assignment, we predict only these four composers:
-
-1. Bach
-2. Beethoven
-3. Chopin
-4. Mozart
+Per the assignment, we predict four composers: Bach, Beethoven, Chopin, and Mozart.
 
 ## Dataset
 
@@ -22,80 +37,53 @@ path = kagglehub.dataset_download("blanderbuss/midi-classic-music")
 DATA_ROOT = os.path.join(path, "midiclassics")   # data is HERE, not at the root
 ```
 
-File counts and class balance: see the inventory table in `/data_notes` (Jamie).
+File counts and class balance: see the inventory in `data_notes/`.
 
-## Read this before you write a loader
+### Read this before you write a loader
 
-Two things in this dataset will silently give you wrong results with no error message.
+Two things in this dataset will silently give you wrong results:
 
-**1. Use recursive glob. Files are in nested subfolders.**
-Bach's files are spread across many subfolders. A flat glob finds only a fraction
-of them and fails silently.
+**1. Use recursive glob.** Bach's files are spread across many subfolders. A flat
+glob finds only a fraction of them and fails silently.
 
 ```python
-# WRONG: misses most of Bach
-glob.glob(f"{DATA_ROOT}/Bach/*.mid")
-
-# RIGHT
-glob.glob(f"{DATA_ROOT}/Bach/**/*.mid", recursive=True)
+glob.glob(f"{DATA_ROOT}/Bach/**/*.mid", recursive=True)   # correct
 ```
 
-**2. Use `midiclassics/` only.**
-The archive root also contains loose MIDI files from other composers and a nested
-`midiclassics.zip`. Ignore both.
+**2. Use `midiclassics/` only.** The archive root has loose files from other
+composers and a nested `midiclassics.zip`. Ignore both.
 
-## Constraints
+## Key methodology notes
 
-**The dataset is heavily imbalanced.** Bach dominates. Overall accuracy alone
-will be misleading, so we report precision, recall, and a confusion matrix per
-composer, and compare every model against the majority-class baseline.
-
-**There is no train/dev/test split. We create it.** Split by piece, stratified by
-composer. Never let windowed segments of the same piece land in both train and
-test, or accuracy will be inflated and meaningless. Applies to both models.
-
-**A small number of files fail to parse.** Skip them on load rather than letting
-them crash the pipeline.
-
-**Watch for near-duplicate files.** Some subfolders appear to hold second copies
-of the same compositions in different encodings. If the same piece lands on both
-sides of the split, results leak.
-
-## Approach
-
-- **LSTM**: reads each piece as a sequence of note events (pitch, duration, velocity, timing)
-- **CNN**: reads each piece as a piano-roll image
-
-Both trained on the same preprocessed data, then compared on accuracy, precision,
-recall, and confusion matrix.
+- **Heavily imbalanced dataset** (Bach dominates), so we report precision, recall,
+  and per-composer results, not just accuracy, and compare against the 63% baseline.
+- **No train/dev/test split ships with the data. We created one** (`data_notes/split_manifest.csv`),
+  split by musical work so movements of the same piece never cross splits (no leakage).
+- Both models use the **same split, same composer labels** (Bach=0, Beethoven=1, Chopin=2, Mozart=3),
+  and the **same file-level aggregation**, so the comparison is fair.
+- Results reflect one committed training run. GPU operations are not fully deterministic,
+  so a rerun can produce slightly different numbers; saved models preserve the reported results.
 
 ## Team
 
 | Member   | Role |
 |----------|------|
-| Paola    | Repo and integration, preprocessing pipeline, shared training setup |
+| Paola    | Repo/integration, preprocessing pipeline, shared split verification, technical accuracy check |
 | Gisselle | Project coordination, LSTM model, report integration |
-| Jamie    | Dataset inspection and inventory, CNN model, figures |
-
-## Deliverables
-
-- **Status Update Form**: due Monday, July 20
-- **Project Report** (PDF, APA 7): `Project_Report-Team2.pdf`
-- **Project Notebook** (.ipynb, exported to PDF or HTML)
-- **Final due Tuesday, August 11, 2:59am.** No extensions. 3 attempts allowed.
-
-## AI tool disclosure is required
-
-The assignment requires us to disclose, cite, and explain any use of AI tools in
-both the code and the report. Track your usage as you go so we are not
-reconstructing it in Week 7. Turnitin is enabled.
+| Jamie    | Dataset inspection, CNN model, figures |
 
 ## Repo structure
 
 ```
-/data_notes    dataset inventory and preprocessing decisions
-/notebooks     working notebooks
-/src           shared helper functions
-/figures       saved plots and visualizations
-/reports       report drafts and exports
+/data_notes    dataset inventory, split manifest
+/notebooks     final_project.ipynb + per-model notebooks
+/models        saved trained models
+/figures       plots, confusion matrices, comparison
+/reports       report and result CSVs
 ```
+
+## AI tool disclosure
+
+AI tools were used to assist with planning, code, and writing. All work was
+reviewed, modified, and verified by the team. See the report's AI Tool Disclosure
+section for details.
